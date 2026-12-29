@@ -36,13 +36,18 @@ public:
                 }
 
             }
-            if(rotted ==true)minutes++;
+            // if(rotted ==true)minutes++;
+            minutes++;
         }
         for(int i=0;i<n;i++){
             for(int j=0;j<m;j++){
                 if(grid[i][j] == 1) return -1;
             }
         }
-        return minutes;
+        if(minutes>0){
+            return minutes-1;
+        }
+        return 0;
+        // return minutes;
     }
 };
