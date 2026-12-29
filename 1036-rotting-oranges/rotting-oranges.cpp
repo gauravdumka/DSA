@@ -9,7 +9,7 @@ public:
             for(int j=0;j<m;j++){
                if(grid[i][j] == 2){
                     q.push({i,j});
-                    vis[i][j]=1;
+                    // vis[i][j]=1;
                 }
             }
         }
@@ -29,7 +29,7 @@ public:
                     int ncol=col+dcol[i];
                     if(nrow>=0 && nrow<n && ncol>=0 && ncol<m && grid[nrow][ncol]==1 ){
                         q.push({nrow,ncol});
-                        vis[nrow][ncol]=1;
+                        // vis[nrow][ncol]=1;
                         grid[nrow][ncol] = 2;
                         rotted=true;
                     }
