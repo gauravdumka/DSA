@@ -27,7 +27,7 @@ public:
                 for(int i=0;i<4;i++){
                     int nrow=row+drow[i];
                     int ncol=col+dcol[i];
-                    if(nrow>=0 && nrow<n && ncol>=0 && ncol<m && grid[nrow][ncol]==1 && !vis[nrow][ncol]){
+                    if(nrow>=0 && nrow<n && ncol>=0 && ncol<m && grid[nrow][ncol]==1 ){
                         q.push({nrow,ncol});
                         vis[nrow][ncol]=1;
                         grid[nrow][ncol] = 2;
@@ -36,18 +36,18 @@ public:
                 }
 
             }
-            // if(rotted ==true)minutes++;
-            minutes++;
+            if(rotted ==true)minutes++;
+            // minutes++;
         }
         for(int i=0;i<n;i++){
             for(int j=0;j<m;j++){
                 if(grid[i][j] == 1) return -1;
             }
         }
-        if(minutes>0){
-            return minutes-1;
-        }
-        return 0;
-        // return minutes;
+        // if(minutes>0){
+        //     return minutes-1;
+        // }
+        // return 0;
+        return minutes;
     }
 };
